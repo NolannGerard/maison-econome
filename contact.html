@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Maison Économe</title>
+  <meta name="description" content="Une question, une remarque ou une proposition de sujet ? Contactez l'équipe de Maison Économe.">
+  <link rel="canonical" href="https://nolangerard.github.io/maison-econome/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maison Économe">
+  <meta property="og:title" content="Contact – Maison Économe">
+  <meta property="og:description" content="Contactez l'équipe de Maison Économe pour toute question ou suggestion.">
+  <meta property="og:url" content="https://nolangerard.github.io/maison-econome/contact.html">
+  <meta property="og:image" content="https://nolangerard.github.io/maison-econome/assets/img/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- EZOIC – SCRIPTS D'EN-TÊTE -->
+  <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+  <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+  <script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+  <script>
+    window.ezstandalone = window.ezstandalone || {};
+    ezstandalone.cmd = ezstandalone.cmd || [];
+  </script>
+  <script src="//ezoicanalytics.com/analytics.js"></script>
+  <!-- FIN SCRIPTS EZOIC -->
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Maison Économe – Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">Maison Économe</span>
+          <span class="brand-tag">Conseils &amp; astuces</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="site-nav" id="navigation-principale" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="container">
+      <div class="page-header">
+        <span class="badge">Écrivez-nous</span>
+        <h1>Contact</h1>
+        <p>Une question sur un guide, une erreur à signaler ou une idée de sujet ? Nous lisons tous les messages.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="contact-layout">
+        <!-- Remplacez l'action par l'URL de votre endpoint Formspree (ou autre service de formulaire) -->
+        <form class="contact-form" action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="post" data-contact>
+          <div class="field">
+            <label for="nom">Votre nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Votre adresse e-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet" required>
+              <option value="">Choisissez un sujet</option>
+              <option value="question">Question sur un article</option>
+              <option value="erreur">Signaler une erreur ou une coquille</option>
+              <option value="suggestion">Proposer un sujet</option>
+              <option value="partenariat">Presse ou partenariat</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div class="field" style="display:flex;gap:.6rem;align-items:flex-start;">
+            <input type="checkbox" id="consentement" name="consentement" required style="width:auto;margin-top:.35rem;">
+            <label for="consentement" style="font-weight:400;font-size:.86rem;color:var(--muted);">J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="politique-confidentialite.html">politique de confidentialité</a>.</label>
+          </div>
+          <button class="btn" type="submit">Envoyer le message</button>
+          <p class="form-message callout" hidden role="status" style="margin-top:1rem;"></p>
+        </form>
+
+        <div class="contact-info">
+          <div class="info-card">
+            <h2>Par e-mail</h2>
+            <p>Vous pouvez aussi nous écrire directement à :<br><a href="mailto:contact@votredomaine.fr">contact@votredomaine.fr</a></p>
+          </div>
+          <div class="info-card">
+            <h2>Délai de réponse</h2>
+            <p>Nous répondons généralement sous 2 à 3 jours ouvrés. Merci de votre patience.</p>
+          </div>
+          <div class="info-card">
+            <h2>Signaler un contenu</h2>
+            <p>Une information vous semble inexacte ou obsolète ? Indiquez-nous l'article concerné et, si possible, la source officielle à jour : nous corrigeons rapidement.</p>
+          </div>
+          <div class="info-card">
+            <h2>Avant de nous écrire</h2>
+            <p>Pour une question sur les aides ou des travaux, un conseiller France Rénov' vous répond gratuitement et de manière personnalisée. Retrouvez aussi nos <a href="guides.html">guides pratiques</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg>
+            </span>
+            <span>
+              <span class="brand-name">Maison Économe</span>
+              <span class="brand-tag">Conseils &amp; astuces</span>
+            </span>
+          </a>
+          <p>Des conseils indépendants et pratiques pour réduire vos factures d'énergie, isoler votre logement et financer vos travaux sereinement.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Guides populaires</h2>
+          <ul>
+            <li><a href="isoler-ses-combles.html">Isoler ses combles</a></li>
+            <li><a href="baisser-facture-chauffage.html">Baisser sa facture de chauffage</a></li>
+            <li><a href="chauffe-eau-thermodynamique.html">Chauffe-eau thermodynamique</a></li>
+            <li><a href="guides.html">Tous les guides</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html#newsletter">Newsletter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Informations légales</h2>
+          <ul>
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+            <li><a href="cookies.html">Politique cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Maison Économe. Tous droits réservés.</p>
+        <p>Site d'information indépendant. Publicités et liens affiliés possibles.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

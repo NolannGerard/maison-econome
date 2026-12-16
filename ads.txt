@@ -1,0 +1,16 @@
+# =========================================================
+# ads.txt – À REMPLACER APRÈS CRÉATION DE VOTRE COMPTE EZOIC
+# =========================================================
+#
+# Ezoic exige un fichier ads.txt valide à la racine de votre domaine.
+# Deux options :
+#
+# 1) Redirection (recommandé si votre hébergeur le permet) :
+#    Redirigez /ads.txt vers :
+#    https://srv.adstxtmanager.com/19390/votredomaine.fr
+#
+# 2) Fichier statique :
+#    Copiez ici le contenu fourni dans votre tableau de bord Ezoic
+#    (ou récupérez-le depuis l'URL ci-dessus) puis supprimez ce texte.
+#
+# Ce fichier d'exemple ne contient volontairement aucune ligne active.
